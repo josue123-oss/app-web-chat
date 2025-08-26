@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat de Ultimo Año</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <header>
+        <h1>💬Chat de Último Año</h1>
+      <button onclick="logoutUser()" id="logout-btn">Cerrar Sesión</button>
+
+
+    </header>
+
+    <div id="user-modal" class="modal">
+        <div class="modal-content">
+            <h2>Bienvenido, por favor ingresa tu nombre</h2>
+            <input type="text" id="username" placeholder="Tu nombre..." autocomplete="off">
+            <h3>Elige tu avatar:</h3>
+            <div id="avatar-options">
+                <img src="assets/img/avatar 1.jpg" alt="Avatar 1" class="avatar-option">
+
+                <img src="assets/img/avatar 2.png" alt="Avatar 2" class="avatar-option">
+                <img src="assets/img/avatar 3.jpg" alt="Avatar 3" class="avatar-option">
+                <img src="assets/img/avatar 4.jpg" alt="Avatar 4" class="avatar-option">
+                <img src="assets/img/avatar 5.jpg" alt="Avatar 5" class="avatar-option">
+                <img src="assets/img/avatar 6.png" alt="Avatar 6" class="avatar-option">
+            </div>
+            <button id="start-chat-btn" disabled>Entrar al chat</button>
+    </div>
+    </div>
+
+    <main id="chat-container" style="display: none;">
+        <div id="messages"></div>
+        <div id="input-area">
+            <input type="text" id="message-input" placeholder="Escribe un mensaje..." autocomplete="off">
+            <button id="send-btn">Enviar</button>
+        </div>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
